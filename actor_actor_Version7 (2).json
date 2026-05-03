@@ -1,0 +1,17 @@
+{
+    "actorSpecification": 1,
+    "name": "substack-newsletter-aggregator-scraper",
+    "title": "Substack Newsletter Aggregator",
+    "description": "Collects high-quality long-form writing for language style mimicking.",
+    "version": "0.0",
+    "meta": {
+        "templateId": "ai-generated-actor",
+        "generatedBy": "Claude (Anthropic)"
+    },
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "dockerfile": "../Dockerfile"
+}

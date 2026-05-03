@@ -1,0 +1,122 @@
+{
+    "title": "Input schema of the Substack Newsletter Aggregator",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Substack URLs",
+            "type": "array",
+            "description": "URLs of Substack newsletters or explore pages.",
+            "editor": "requestListSources",
+            "prefill": [
+                {
+                    "url": "https://substack.com/browse/technology"
+                }
+            ]
+        },
+        "maxArticlesToScrape": {
+            "title": "Max Articles to Scrape",
+            "type": "integer",
+            "description": "Maximum number of articles to collect.",
+            "default": 50
+        },
+        "categories": {
+            "title": "Newsletter Categories",
+            "type": "array",
+            "description": "Filter by category (Technology, Writing, Business, etc.)",
+            "editor": "json",
+            "default": ["technology", "writing", "business"]
+        },
+        "minArticleLength": {
+            "title": "Minimum Article Length (words)",
+            "type": "integer",
+            "description": "Skip articles shorter than this word count.",
+            "default": 800
+        },
+        "maxArticleLength": {
+            "title": "Maximum Article Length (words)",
+            "type": "integer",
+            "description": "Skip articles longer than this (for quality focus).",
+            "default": 10000
+        },
+        "extractContent": {
+            "title": "Extract Full Article Content",
+            "type": "boolean",
+            "description": "Extract complete article text.",
+            "default": true
+        },
+        "extractMetadata": {
+            "title": "Extract Metadata",
+            "type": "boolean",
+            "description": "Extract title, author, publication date, tags.",
+            "default": true
+        },
+        "analyzeWritingStyle": {
+            "title": "Analyze Writing Style",
+            "type": "boolean",
+            "description": "Calculate style metrics (tone, complexity, sentiment).",
+            "default": true
+        },
+        "extractStructure": {
+            "title": "Extract Article Structure",
+            "type": "boolean",
+            "description": "Identify sections, paragraphs, and formatting.",
+            "default": true
+        },
+        "extractVocabulary": {
+            "title": "Extract Vocabulary Analysis",
+            "type": "boolean",
+            "description": "Analyze word frequency, unique words, vocabulary level.",
+            "default": true
+        },
+        "extractSentences": {
+            "title": "Extract Sentence Examples",
+            "type": "boolean",
+            "description": "Sample interesting sentences for style study.",
+            "default": true
+        },
+        "extractHeadings": {
+            "title": "Extract Headings",
+            "type": "boolean",
+            "description": "Preserve heading hierarchy and structure.",
+            "default": true
+        },
+        "removePaywall": {
+            "title": "Handle Paywalls",
+            "type": "boolean",
+            "description": "Attempt to access preview/free content.",
+            "default": true
+        },
+        "includeAuthorInfo": {
+            "title": "Include Author Information",
+            "type": "boolean",
+            "description": "Extract author bio and style profile.",
+            "default": true
+        },
+        "trackEngagement": {
+            "title": "Track Engagement Metrics",
+            "type": "boolean",
+            "description": "Capture likes, comments, shares if available.",
+            "default": true
+        },
+        "dateRange": {
+            "title": "Date Range (days back)",
+            "type": "integer",
+            "description": "Only scrape articles from last X days (0 = all).",
+            "default": 180
+        },
+        "qualityFilter": {
+            "title": "Apply Quality Filter",
+            "type": "boolean",
+            "description": "Filter by readability score and writing quality.",
+            "default": true
+        },
+        "outputFormat": {
+            "title": "Output Format",
+            "type": "string",
+            "description": "Export format for articles.",
+            "enum": ["json", "markdown", "txt"],
+            "default": "json"
+        }
+    }
+}

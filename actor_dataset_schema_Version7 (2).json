@@ -1,0 +1,119 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "articles": {
+            "title": "Articles Database",
+            "transformation": {
+                "fields": ["articleId", "title", "author", "newsletter", "publishDate", "wordCount", "readabilityScore", "category"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "articleId": {
+                        "label": "Article ID",
+                        "format": "text"
+                    },
+                    "title": {
+                        "label": "Title",
+                        "format": "text"
+                    },
+                    "author": {
+                        "label": "Author",
+                        "format": "text"
+                    },
+                    "newsletter": {
+                        "label": "Newsletter",
+                        "format": "text"
+                    },
+                    "publishDate": {
+                        "label": "Published",
+                        "format": "date"
+                    },
+                    "wordCount": {
+                        "label": "Words",
+                        "format": "number"
+                    },
+                    "readabilityScore": {
+                        "label": "Readability",
+                        "format": "text"
+                    },
+                    "category": {
+                        "label": "Category",
+                        "format": "text"
+                    }
+                }
+            }
+        },
+        "authors": {
+            "title": "Authors Index",
+            "transformation": {
+                "fields": ["authorId", "authorName", "newsletter", "articlesCount", "avgWordCount", "styleProfile"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "authorId": {
+                        "label": "Author ID",
+                        "format": "text"
+                    },
+                    "authorName": {
+                        "label": "Name",
+                        "format": "text"
+                    },
+                    "newsletter": {
+                        "label": "Newsletter",
+                        "format": "text"
+                    },
+                    "articlesCount": {
+                        "label": "Articles",
+                        "format": "number"
+                    },
+                    "avgWordCount": {
+                        "label": "Avg Words",
+                        "format": "number"
+                    },
+                    "styleProfile": {
+                        "label": "Style",
+                        "format": "text"
+                    }
+                }
+            }
+        },
+        "styles": {
+            "title": "Writing Style Profiles",
+            "transformation": {
+                "fields": ["styleName", "author", "tone", "complexity", "sentenceLength", "vocabulary"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "styleName": {
+                        "label": "Style Name",
+                        "format": "text"
+                    },
+                    "author": {
+                        "label": "Author",
+                        "format": "text"
+                    },
+                    "tone": {
+                        "label": "Tone",
+                        "format": "text"
+                    },
+                    "complexity": {
+                        "label": "Complexity",
+                        "format": "text"
+                    },
+                    "sentenceLength": {
+                        "label": "Avg Sentence Length",
+                        "format": "number"
+                    },
+                    "vocabulary": {
+                        "label": "Vocabulary Level",
+                        "format": "text"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,36 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Output schema of the Substack Newsletter Aggregator",
+    "properties": {
+        "articlesOverview": {
+            "type": "string",
+            "title": "Articles Overview",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=articles"
+        },
+        "authorsIndex": {
+            "type": "string",
+            "title": "Authors Index",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=authors"
+        },
+        "writingStyleProfiles": {
+            "type": "string",
+            "title": "Writing Style Profiles",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=styles"
+        },
+        "completeArticleDatabase": {
+            "type": "string",
+            "title": "Complete Article Database",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records?key=ARTICLES_DATABASE"
+        },
+        "styleAnalysisReport": {
+            "type": "string",
+            "title": "Style Analysis Report",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records?key=STYLE_ANALYSIS"
+        },
+        "vocabularyIndex": {
+            "type": "string",
+            "title": "Vocabulary Index",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records?key=VOCABULARY_INDEX"
+        }
+    }
+}
